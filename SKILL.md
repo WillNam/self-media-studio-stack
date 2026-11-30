@@ -1,12 +1,9 @@
 ---
 name: self-media-studio-stack
 description: >-
-  Routes self-media production across four third-party open-source tools:
-  Beav (Xiaohongshu/ops), awesome-short-drama-skills (AI short/manju drama),
-  OpenMotion (branded motion/CapCut-style edit), digital-human-koubo (one-photo
-  talking-head). Use when the user asks to build a one-person media studio,
-  choose among these four repos, install them, chain XHS图文→短剧→动效→数字人口播,
-  or mentions Beav / OpenMotion / digital-human-koubo / awesome-short-drama-skills.
+  一人自媒体工作室编排：按目标路由到 Beav（小红书运营）、awesome-short-drama-skills（AI短剧/漫剧）、
+  OpenMotion（品牌动效）、digital-human-koubo（一张照片数字人口播），并给出安装命令与工具间交接物。
+  用于搭建一人工作室、四选一工具选型、XHS图文→短剧→动效→口播产线串联，或提到上述仓库名称时。
 ---
 
 # 自媒体工作室编排（4 工具栈）
